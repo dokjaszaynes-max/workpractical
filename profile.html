@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Profile</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="stylepage1.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top nav-purple">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="my_first_page.html">My Website</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="my_first_page.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="profile.html">My Profile</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="responsive_cards.html">Cards</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-8 col-lg-6">
+        <div class="card page-card shadow-sm border-0 p-4 text-center">
+
+          <h1>Puteri Nur Farissya</h1>
+
+          <h2>About Me</h2>
+          <p class="mx-auto">
+            I am a student learning web development who enjoys reading novels and listening to music.
+          </p>
+
+          <h2>My Skills</h2>
+          <ol class="skills-list">
+            <li>HTML &amp; CSS</li>
+            <li>Basic JavaScript</li>
+            <li>UI Design</li>
+          </ol>
+
+          <div class="table-responsive mt-3 mb-4">
+            <table class="table table-bordered align-middle mb-0">
+              <thead>
+                <tr>
+                  <th>Skill</th>
+                  <th>Proficiency</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>HTML &amp; CSS</td>
+                  <td>Intermediate</td>
+                </tr>
+                <tr>
+                  <td>Basic JavaScript</td>
+                  <td>Beginner</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div>
+            <a class="testbtn" href="my_first_page.html">Back to First Page</a> <a class="testbtn" href="responsive_cards.html">Cards</a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
